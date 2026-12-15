@@ -8,9 +8,9 @@
 
 <br>
 
-<a href="https://github.com/Santoshmk126"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/Santoshmk126"><img src="assets/badges/github.svg" alt="GitHub" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/santosh-kumar-kuppannagari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/santosh-kumar-kuppannagari/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
 
 </div>
 
@@ -97,10 +97,10 @@ I’m interested in engineering AI systems where models can **reason, interact w
 ## 💻 Languages & Development
 
 <p align="center">
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /></a>&nbsp;
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /></a>&nbsp;
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /></a>&nbsp;
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /></a>
+  <a href="https://www.python.org/"><img src="assets/icons/python.svg" width="48" height="48" alt="Python" /></a>&nbsp;
+  <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="48" height="48" alt="Git" /></a>&nbsp;
+  <a href="https://github.com/"><img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" /></a>&nbsp;
+  <a href="https://code.visualstudio.com/"><img src="assets/icons/vscode.svg" width="48" height="48" alt="VS Code" /></a>
 </p>
 
 ---
@@ -110,10 +110,10 @@ I’m interested in engineering AI systems where models can **reason, interact w
 <p align="center">
   <a href="https://numpy.org/"><img src="assets/icons/numpy.svg" width="48" height="48" alt="NumPy" /></a>&nbsp;
   <a href="https://pandas.pydata.org/"><img src="assets/icons/pandas.svg" width="48" height="48" alt="Pandas" /></a>&nbsp;
-  <a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="Scikit-learn" /></a>&nbsp;
+  <a href="https://scikit-learn.org/"><img src="assets/icons/sklearn.svg" width="48" height="48" alt="Scikit-learn" /></a>&nbsp;
   <a href="https://matplotlib.org/"><img src="assets/icons/matplotlib.svg" width="48" height="48" alt="Matplotlib" /></a>&nbsp;
   <a href="https://seaborn.pydata.org/"><img src="assets/icons/seaborn.svg" width="48" height="48" alt="Seaborn" /></a>&nbsp;
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL / MySQL" /></a>
+  <a href="https://www.mysql.com/"><img src="assets/icons/mysql.svg" width="48" height="48" alt="SQL / MySQL" /></a>
 </p>
 
 <div align="center">
@@ -174,7 +174,7 @@ I’m interested in engineering AI systems where models can **reason, interact w
 <table>
   <tr>
     <td align="center" width="130">
-      <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" /></a>
+      <a href="https://fastapi.tiangolo.com/"><img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" /></a>
       <br /><sub><b>FastAPI</b></sub>
     </td>
     <td align="center" width="130">
@@ -186,7 +186,7 @@ I’m interested in engineering AI systems where models can **reason, interact w
       <br /><sub><b>JSON</b></sub>
     </td>
     <td align="center" width="130">
-      <a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="API Integration" /></a>
+      <a href="https://www.postman.com/"><img src="assets/icons/postman.svg" width="48" height="48" alt="API Integration" /></a>
       <br /><sub><b>API Integration</b></sub>
     </td>
   </tr>
@@ -216,10 +216,10 @@ An AI-powered workflow exploring:
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square" alt="LLMs" />
-<img src="https://img.shields.io/badge/Agents-FF6F00?style=flat-square" alt="Agents" />
-<img src="https://img.shields.io/badge/Automation-2088FF?style=flat-square" alt="Automation" />
+<img src="assets/badges/python.svg" alt="Python" />
+<img src="assets/badges/llms.svg" alt="LLMs" />
+<img src="assets/badges/agents.svg" alt="Agents" />
+<img src="assets/badges/automation.svg" alt="Automation" />
 
 </td>
 </tr>
@@ -233,11 +233,11 @@ An AI-powered workflow exploring:
 <table>
   <tr>
     <td align="center" width="130">
-      <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" /></a>
+      <a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" /></a>
       <br /><sub><b>Docker</b></sub>
     </td>
     <td align="center" width="130">
-      <a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" /></a>
+      <a href="https://fastapi.tiangolo.com/"><img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" /></a>
       <br /><sub><b>FastAPI</b></sub>
     </td>
     <td align="center" width="130">
@@ -300,7 +300,7 @@ An AI-powered workflow exploring:
 
 <br>
 
-<a href="https://www.linkedin.com/in/santosh-kumar-kuppannagari/"><img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's Connect" /></a>
+<a href="https://www.linkedin.com/in/santosh-kumar-kuppannagari/"><img src="assets/badges/lets-connect.svg" alt="Let's Connect" /></a>
 
 <br><br>
 
